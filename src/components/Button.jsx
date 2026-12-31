@@ -1,4 +1,3 @@
-JavaScript
 const Button = ({ text, className = "" }) => {
   return (
     <button
